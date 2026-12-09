@@ -30,9 +30,9 @@ Beskar is a modular suite of foundational .NET libraries engineered for scenario
 Install any library directly from NuGet:
 
 ```bash
-dotnet add package Beskar.Networking
-dotnet add package Beskar.Markdown
-dotnet add package Beskar.Memory
+Beskar.Networking
+Beskar.Markdown
+Beskar.Memory
 ```
 
 ## License
