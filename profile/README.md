@@ -13,6 +13,7 @@ Beskar is a modular suite of foundational .NET libraries engineered for scenario
 | **[Beskar.Networking](https://github.com/Beskar-Libraries/Beskar.Networking)** | High-performance, pipeline-based networking stack for modern .NET. | Transport-agnostic abstractions across TCP, WebSockets, QUIC, UDP, UDS, Named Pipes, and In-Memory; MQTT v3.1.1 & v5.0 broker/client; Raft consensus engine; reliable multi-channel UDP; built-in chaos engineering and OpenTelemetry metrics. |
 | **[Beskar.Markdown](https://github.com/Beskar-Libraries/Beskar.Markdown)** | Zero-copy Markdown parser and HTML renderer. | CommonMark-compliant parsing built on `Span<T>` and stack-allocated buffers, extensible AST nodes, frontmatter support, sluggable headers, template variables, and code interception. |
 | **[Beskar.Memory](https://github.com/Beskar-Libraries/Beskar.Memory)** | Low-allocation memory primitives and code-generation utilities. | Stack-only and heap-safe memory owners, lock-free object pools, ring buffers, hardware-accelerated bitsets, zero-allocation binary readers/writers, and Roslyn incremental source generator helpers. |
+| **[Beskar.Audit](https://github.com/Beskar-Libraries/Beskar.Audit)** | High-performance, source-generated auditing and compliance framework for modern .NET. | Compile-time `[AuditEvent]` and `[AuditDiff]` Roslyn source generation, per-scope SHA-256 hash chains with HMAC/ECDSA P-256 checkpoints, AES-256-GCM GDPR crypto-shredding, compile-time localization, batched hydration, time-travel replay, anomaly detection, SIEM exports, and pluggable file, EF Core, PostgreSQL `COPY`, and `Beskar.Mqtt` adapters. |
 
 ---
 
@@ -33,6 +34,7 @@ Install any library directly from NuGet:
 Beskar.Networking
 Beskar.Markdown
 Beskar.Memory
+Beskar.Audit
 ```
 
 ## License
