@@ -19,6 +19,7 @@ Beskar is a modular suite of foundational .NET libraries engineered for scenario
 | **[Beskar.Memory](https://github.com/Beskar-Libraries/Beskar.Memory)** | Low-allocation memory primitives and code-generation utilities. | Stack-only and heap-safe memory owners, lock-free object pools, ring buffers, hardware-accelerated bitsets, zero-allocation binary readers/writers, and Roslyn incremental source generator helpers. |
 | **[Beskar.Audit](https://github.com/Beskar-Libraries/Beskar.Audit)** | High-performance, source-generated auditing and compliance framework for modern .NET. | Compile-time `[AuditEvent]` and `[AuditDiff]` Roslyn source generation, per-scope SHA-256 hash chains with HMAC/ECDSA P-256 checkpoints, AES-256-GCM GDPR crypto-shredding, compile-time localization, batched hydration, time-travel replay, anomaly detection, SIEM exports, and pluggable file, EF Core, PostgreSQL `COPY`, and `Beskar.Mqtt` adapters. |
 | **[Beskar.FeatureFlags](https://github.com/Beskar-Libraries/Beskar.FeatureFlags)** | High-performance, source-generated feature flags and live configuration engine for modern .NET. | Compile-time `[FlagSet]`, `[FeatureFlag]`, and `[LiveConfig]` Roslyn source generation, lock-free `FrozenDictionary` reads, deterministic Murmur3/FNV-1a rollouts, targeting rules, SemVer 2.0 matching, schedules, prerequisites, per-flag and global kill switches, OpenTelemetry metrics, and pluggable JSON file, environment, EF Core, `Beskar.Mqtt` v5.0 cluster sync, and `Beskar.Audit` adapters. |
+| **[Beskar.Pipelines](https://github.com/Beskar-Libraries/Beskar.Pipelines)** | High-performance, source-generated CQRS, streaming, and request pipeline engine for modern .NET. | Compile-time Roslyn struct-continuation dispatch, NativeAOT-ready zero-reflection executors, cross-assembly modular monolith composition and event fan-out, built-in HMAC-SHA256 auth, localization, validation, rate limiting, concurrency bulkheads, response caching, idempotency, retries/timeouts, OpenTelemetry metrics, zero-copy `System.IO.Pipelines` streaming, and pluggable ASP.NET Core (`[HttpEndpoint]`, raw Kestrel pipes, SSE), `Beskar.Mqtt` v5.0 cluster sync, `Beskar.Audit`, and `Beskar.FeatureFlags` adapters. |
 
 ---
 
@@ -41,6 +42,7 @@ Beskar.Markdown
 Beskar.Memory
 Beskar.Audit
 Beskar.FeatureFlags
+Beskar.Pipelines
 ```
 
 ## License
