@@ -42,6 +42,6 @@ Beskar.Audit
 ```
 
 ## License
-All repositories in the Beskar suite are open-source under the MIT License unless otherwise noted in an individual repository.
+All repositories in the Beskar suite are open-source under the MIT License unless otherwise noted in an individual repository. Everything is completely free to anyone.
 
 Disclaimer: Beskar is an independent open-source software project and is not affiliated with, endorsed by, or sponsored by The Walt Disney Company or Lucasfilm Ltd.
