@@ -18,6 +18,7 @@ Beskar is a modular suite of foundational .NET libraries engineered for scenario
 | **[Beskar.Markdown](https://github.com/Beskar-Libraries/Beskar.Markdown)** | Zero-copy Markdown parser and HTML renderer. | CommonMark-compliant parsing built on `Span<T>` and stack-allocated buffers, extensible AST nodes, frontmatter support, sluggable headers, template variables, and code interception. |
 | **[Beskar.Memory](https://github.com/Beskar-Libraries/Beskar.Memory)** | Low-allocation memory primitives and code-generation utilities. | Stack-only and heap-safe memory owners, lock-free object pools, ring buffers, hardware-accelerated bitsets, zero-allocation binary readers/writers, and Roslyn incremental source generator helpers. |
 | **[Beskar.Audit](https://github.com/Beskar-Libraries/Beskar.Audit)** | High-performance, source-generated auditing and compliance framework for modern .NET. | Compile-time `[AuditEvent]` and `[AuditDiff]` Roslyn source generation, per-scope SHA-256 hash chains with HMAC/ECDSA P-256 checkpoints, AES-256-GCM GDPR crypto-shredding, compile-time localization, batched hydration, time-travel replay, anomaly detection, SIEM exports, and pluggable file, EF Core, PostgreSQL `COPY`, and `Beskar.Mqtt` adapters. |
+| **[Beskar.FeatureFlags](https://github.com/Beskar-Libraries/Beskar.FeatureFlags)** | High-performance, source-generated feature flags and live configuration engine for modern .NET. | Compile-time `[FlagSet]`, `[FeatureFlag]`, and `[LiveConfig]` Roslyn source generation, lock-free `FrozenDictionary` reads, deterministic Murmur3/FNV-1a rollouts, targeting rules, SemVer 2.0 matching, schedules, prerequisites, per-flag and global kill switches, OpenTelemetry metrics, and pluggable JSON file, environment, EF Core, `Beskar.Mqtt` v5.0 cluster sync, and `Beskar.Audit` adapters. |
 
 ---
 
@@ -39,6 +40,7 @@ Beskar.Networking
 Beskar.Markdown
 Beskar.Memory
 Beskar.Audit
+Beskar.FeatureFlags
 ```
 
 ## License
