@@ -20,6 +20,7 @@ Beskar is a modular suite of foundational .NET libraries engineered for scenario
 | **[Beskar.Audit](https://github.com/Beskar-Libraries/Beskar.Audit)** | Source-generated auditing and compliance framework. | `[AuditEvent]` and `[AuditDiff]` source generation, SHA-256 hash chains with HMAC/ECDSA checkpoints, AES-256-GCM crypto-shredding, time-travel replay, SIEM exports, and EF Core, PostgreSQL, and `Beskar.Mqtt` adapters. |
 | **[Beskar.FeatureFlags](https://github.com/Beskar-Libraries/Beskar.FeatureFlags)** | Source-generated feature flags and live configuration engine. | `[FlagSet]`, `[FeatureFlag]`, and `[LiveConfig]` source generation, lock-free `FrozenDictionary` reads, deterministic rollouts, targeting rules, SemVer matching, kill switches, and file, EF Core, `Beskar.Mqtt`, and `Beskar.Audit` adapters. |
 | **[Beskar.Pipelines](https://github.com/Beskar-Libraries/Beskar.Pipelines)** | Source-generated CQRS, streaming, and request pipeline engine. | Compile-time struct-continuation dispatch, NativeAOT-ready handlers, multi-assembly event fan-out, built-in HMAC auth, rate limiting, idempotency, caching, `System.IO.Pipelines` streaming, and ASP.NET Core, `Beskar.Mqtt`, `Beskar.Audit`, and `Beskar.FeatureFlags` adapters. |
+| **[Beskar.Secrets](https://github.com/Beskar-Libraries/Beskar.Secrets)** | Zero-allocation secret management and envelope encryption engine. | `[SecretSection]` source generation, AEAD envelopes with O(1) DEK rewrap, Shamir-sealed file vaults, least-privilege glob ACLs, OS-pinned memory, KMS/DPAPI auto-unseal, and SQLite/PostgreSQL, `Beskar.Mqtt`, ASP.NET Core, and `Beskar.Audit` adapters. |
 
 ---
 
@@ -43,6 +44,7 @@ Beskar.Memory
 Beskar.Audit
 Beskar.FeatureFlags
 Beskar.Pipelines
+Beskar.Secrets
 ```
 
 ## License
