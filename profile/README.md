@@ -10,6 +10,19 @@ Beskar is a modular suite of foundational .NET libraries engineered for scenario
 
 ---
 
+## What Beskar Stands For
+
+**Beskar** treats performance, memory discipline, and code craftsmanship as one art.
+
+* **B - Byte-Exact:** Memory treated as a first-class resource; stack buffers, pooled owners, and zero wasted allocations.
+* **E - Elegant:** High performance without pointer soup; clean, idiomatic APIs that read with clarity and grace.
+* **S - Span-First:** Built around `Span<T>`, pipelines, and compile-time code generation from the ground up.
+* **K - Known-Cost:** Deterministic execution with no hidden allocations, reflection magic, or surprise GC pauses.
+* **A - AOT-Native:** Reflection-free, trim-safe, and engineered for modern .NET NativeAOT performance.
+* **R - Refined:** Software shaped as craft; minimal, disciplined, and stripped of everything non-essential.
+
+---
+
 ## Libraries in the Suite
 
 | Library | Description | Key Capabilities |
