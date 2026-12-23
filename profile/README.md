@@ -22,6 +22,7 @@ Beskar is a modular suite of foundational .NET libraries engineered for scenario
 | **[Beskar.Pipelines](https://github.com/Beskar-Libraries/Beskar.Pipelines)** | Source-generated CQRS, streaming, and request pipeline engine. | Compile-time struct-continuation dispatch, NativeAOT-ready handlers, multi-assembly event fan-out, built-in HMAC auth, rate limiting, idempotency, caching, `System.IO.Pipelines` streaming, and ASP.NET Core, `Beskar.Mqtt`, `Beskar.Audit`, and `Beskar.FeatureFlags` adapters. |
 | **[Beskar.Secrets](https://github.com/Beskar-Libraries/Beskar.Secrets)** | Zero-allocation secret management and envelope encryption engine. | `[SecretSection]` source generation, AEAD envelopes with O(1) DEK rewrap, Shamir-sealed file vaults, least-privilege glob ACLs, OS-pinned memory, KMS/DPAPI auto-unseal, and SQLite/PostgreSQL, `Beskar.Mqtt`, ASP.NET Core, and `Beskar.Audit` adapters. |
 | **[Beskar.Leases](https://github.com/Beskar-Libraries/Beskar.Leases)** | Zero-allocation distributed locking, fencing, and coordination engine. | `[LeaseCatalog]` source generation, monotonic 64-bit fencing tokens, writer-fair RW locks with atomic upgrade/downgrade, semaphores, re-entrant flows, leader election, distributed barriers, and SQLite, PostgreSQL, SQL Server, Raft, `Beskar.Mqtt`, and `Beskar.Audit` adapters. |
+| **[Beskar.Localization](https://github.com/Beskar-Libraries/Beskar.Localization)** | Source-generated, zero-allocation localization and i18n engine. | `[LocalizationCatalog]` source generation from JSON/PO files, `IBufferWriter` UTF-16/UTF-8 formatting, full CLDR cardinal/ordinal plurals, ICU MessageFormat, RFC 9110 `Accept-Language` negotiation, pseudo-localization, and ASP.NET Core, Pages, `Beskar.Audit`, and `Beskar.Pipelines` adapters. |
 
 ---
 
@@ -47,6 +48,7 @@ Beskar.FeatureFlags
 Beskar.Pipelines
 Beskar.Secrets
 Beskar.Leases
+Beskar.Localization
 ```
 
 ## License
