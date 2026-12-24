@@ -36,6 +36,7 @@ Beskar is a modular suite of foundational .NET libraries engineered for scenario
 | **[Beskar.Secrets](https://github.com/Beskar-Libraries/Beskar.Secrets)** | Zero-allocation secret management and envelope encryption engine. | `[SecretSection]` source generation, AEAD envelopes with O(1) DEK rewrap, Shamir-sealed file vaults, least-privilege glob ACLs, OS-pinned memory, KMS/DPAPI auto-unseal, and SQLite/PostgreSQL, `Beskar.Mqtt`, ASP.NET Core, and `Beskar.Audit` adapters. |
 | **[Beskar.Leases](https://github.com/Beskar-Libraries/Beskar.Leases)** | Zero-allocation distributed locking, fencing, and coordination engine. | `[LeaseCatalog]` source generation, monotonic 64-bit fencing tokens, writer-fair RW locks with atomic upgrade/downgrade, semaphores, re-entrant flows, leader election, distributed barriers, and SQLite, PostgreSQL, SQL Server, Raft, `Beskar.Mqtt`, and `Beskar.Audit` adapters. |
 | **[Beskar.Localization](https://github.com/Beskar-Libraries/Beskar.Localization)** | Source-generated, zero-allocation localization and i18n engine. | `[LocalizationCatalog]` source generation from JSON/PO files, `IBufferWriter` UTF-16/UTF-8 formatting, full CLDR cardinal/ordinal plurals, ICU MessageFormat, RFC 9110 `Accept-Language` negotiation, pseudo-localization, and ASP.NET Core, Pages, `Beskar.Audit`, and `Beskar.Pipelines` adapters. |
+| **[Beskar.Validation](https://github.com/Beskar-Libraries/Beskar.Validation)** | Source-generated, zero-allocation input and domain validation engine. | `[Validate]` source generation with 92 attributes, tri-state `Patch<T>` / `Optional<T>`, streaming RFC 7807 / RFC 9457 JSON, SSRF/ReDoS defenses, `IOptions<T>` validation, `Beskar.Memory` integration, and ASP.NET Core, `Beskar.Pipelines`, and `Beskar.Localization` adapters. |
 
 ---
 
@@ -62,6 +63,7 @@ Beskar.Pipelines
 Beskar.Secrets
 Beskar.Leases
 Beskar.Localization
+Beskar.Validation
 ```
 
 ## License
