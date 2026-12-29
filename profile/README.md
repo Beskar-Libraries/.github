@@ -38,6 +38,7 @@ Beskar is a modular suite of foundational .NET libraries engineered for scenario
 | **[Beskar.Localization](https://github.com/Beskar-Libraries/Beskar.Localization)** | Source-generated, zero-allocation localization and i18n engine. | `[LocalizationCatalog]` source generation from JSON/PO files, `IBufferWriter` UTF-16/UTF-8 formatting, full CLDR cardinal/ordinal plurals, ICU MessageFormat, RFC 9110 `Accept-Language` negotiation, pseudo-localization, and ASP.NET Core, Pages, `Beskar.Audit`, and `Beskar.Pipelines` adapters. |
 | **[Beskar.Validation](https://github.com/Beskar-Libraries/Beskar.Validation)** | Source-generated, zero-allocation input and domain validation engine. | `[Validate]` source generation with 92 attributes, tri-state `Patch<T>` / `Optional<T>`, streaming RFC 7807 / RFC 9457 JSON, SSRF/ReDoS defenses, `IOptions<T>` validation, `Beskar.Memory` integration, and ASP.NET Core, `Beskar.Pipelines`, and `Beskar.Localization` adapters. |
 | **[Beskar.Tokens](https://github.com/Beskar-Libraries/Beskar.Tokens)** | Zero-reflection authentication primitives and compile-time bitmask RBAC. | Prefixed API keys, span-based JWT (HS/ES/RS/PS/EdDSA/FIPS 204 `ML-DSA`), PASETO v3/v4, TOTP/HOTP & recovery codes, AES-256-GCM action tokens, RFC 9106 `Argon2id` hashing, `[PermissionSet]` 128/256/512-bit RBAC (`Beskar.Permissions`), and ASP.NET Core, EF Core, `Beskar.Secrets`, `Beskar.Pipelines`, and `Beskar.Audit` adapters. |
+| **[Beskar.Storage](https://github.com/Beskar-Libraries/Beskar.Storage)** | Zero-reflection unified blob storage, routing, and media engine. | `[StorageBucket]` / `[MediaPreset]` source generation, Local Disk, In-Memory, and zero-SDK S3/R2/MinIO SigV4 stores, multi-store routing, magic-byte MIME security, HMAC/SigV4 presigning, Brotli/Zstd static assets, responsive media pipeline, and ASP.NET Core (REST + S3 gateway), SQLite, PostgreSQL, `Beskar.Audit`, and `Beskar.Leases` adapters. |
 
 ---
 
@@ -66,6 +67,7 @@ Beskar.Leases
 Beskar.Localization
 Beskar.Validation
 Beskar.Tokens
+Beskar.Storage
 ```
 
 ## License
