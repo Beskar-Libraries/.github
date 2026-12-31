@@ -71,6 +71,6 @@ Beskar.Storage
 ```
 
 ## License
-All repositories in the Beskar suite are open-source under the MIT License unless otherwise noted in an individual repository. Everything is completely free to anyone.
+All repositories in the Beskar suite are source-available under the [MIT + No Capture License (MITNC-1.1)](https://github.com/the-shop/mitnc) unless otherwise noted in an individual repository. Commercial use, forks, and redistribution are free for everyone who is not an Excluded Party under MITNC-1.1.
 
-Disclaimer: Beskar is an independent open-source software project and is not affiliated with, endorsed by, or sponsored by The Walt Disney Company or Lucasfilm Ltd.
+Disclaimer: Beskar is an independent source-available software project and is not affiliated with, endorsed by, or sponsored by The Walt Disney Company or Lucasfilm Ltd.
