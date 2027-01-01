@@ -39,6 +39,9 @@ Beskar is a modular suite of foundational .NET libraries engineered for scenario
 | **[Beskar.Validation](https://github.com/Beskar-Libraries/Beskar.Validation)** | Source-generated, zero-allocation input and domain validation engine. | `[Validate]` source generation with 92 attributes, tri-state `Patch<T>` / `Optional<T>`, streaming RFC 7807 / RFC 9457 JSON, SSRF/ReDoS defenses, `IOptions<T>` validation, `Beskar.Memory` integration, and ASP.NET Core, `Beskar.Pipelines`, and `Beskar.Localization` adapters. |
 | **[Beskar.Tokens](https://github.com/Beskar-Libraries/Beskar.Tokens)** | Zero-reflection authentication primitives and compile-time bitmask RBAC. | Prefixed API keys, span-based JWT (HS/ES/RS/PS/EdDSA/FIPS 204 `ML-DSA`), PASETO v3/v4, TOTP/HOTP & recovery codes, AES-256-GCM action tokens, RFC 9106 `Argon2id` hashing, `[PermissionSet]` 128/256/512-bit RBAC (`Beskar.Permissions`), and ASP.NET Core, EF Core, `Beskar.Secrets`, `Beskar.Pipelines`, and `Beskar.Audit` adapters. |
 | **[Beskar.Storage](https://github.com/Beskar-Libraries/Beskar.Storage)** | Zero-reflection unified blob storage, routing, and media engine. | `[StorageBucket]` / `[MediaPreset]` source generation, Local Disk, In-Memory, and zero-SDK S3/R2/MinIO SigV4 stores, multi-store routing, magic-byte MIME security, HMAC/SigV4 presigning, Brotli/Zstd static assets, responsive media pipeline, and ASP.NET Core (REST + S3 gateway), SQLite, PostgreSQL, `Beskar.Audit`, and `Beskar.Leases` adapters. |
+| **[Beskar.Cache](https://github.com/Beskar-Libraries/Beskar.Cache)** | Binary-only NativeAOT caching engine, client, and standalone server. | `[CacheKey]` and `[CacheCodec]` source generation, fixed 16 B binary wire protocol v1 with `uint32` CorrelationId multiplexing, 22 inline .NET primitives (`0 B` array alloc), checked atomic `INumber<T>` math across 14 numeric types, sharded SIEVE + P2C eviction, single-RTT 64-bit CAS/CAD, tiered L1+L2 caching, single-flight coalescing, standalone `beskar-cache` TCP/TLS host, and `Beskar.Mqtt` L1 invalidation adapter. |
+| **[Beskar.Money](https://github.com/Beskar-Libraries/Beskar.Money)** | Exact fixed-point money, penny-safe allocation, and FX engine. | Blittable 16-byte `Money` (`Int64`) and 32-byte `BigMoney` (`Int128`), O(1) 165-currency ISO 4217 `[FastEnum]` registry, checked minor-unit and basis-point math, stack-first `MoneyAllocator` (Hamilton `LargestRemainder` and `DeterministicRoundRobin`), immutable SHA-256-fingerprinted `FxRateSnapshot` with exact rational direct/inverse/pivot triangulation, NativeAOT JSON & UTF-8 formatting, and `Beskar.Validation`, `Beskar.Audit`, `Beskar.Mqtt` (HMAC-SHA256 cluster sync), and EF Core adapters. |
+| **[Beskar.Time](https://github.com/Beskar-Libraries/Beskar.Time)** | Span-first, nanosecond-precision temporal, DST, and scheduling engine. | Blittable 16-byte `Int128` `Instant`, `Duration`, `LocalDate`, `LocalTime`, `OffsetDateTime`, and `ZonedDateTime`, O(log N) IANA DST transitions with explicit `Strict`/`Lenient` gap resolution, lock-free timer-refreshed `CoarseClock` and deterministic `FakeClock`, `ClockDriftMonitor`, `TARGET2`/`DE`/`US` business holiday calendars and SLA working-hours math, DST-safe `CronSchedule` & `RecurrenceRule`, pooled `IntervalAlgebra`, RFC 9557/9110 UTF-8 codecs, and `Beskar.Validation`, EF Core, ASP.NET Core, and `Beskar.Audit` adapters. |
 
 ---
 
@@ -68,6 +71,9 @@ Beskar.Localization
 Beskar.Validation
 Beskar.Tokens
 Beskar.Storage
+Beskar.Cache
+Beskar.Money
+Beskar.Time
 ```
 
 ## License
